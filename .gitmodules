@@ -1,0 +1,12 @@
+[submodule "services/api-gateway-auth"]
+	path = services/api-gateway-auth
+	url = https://github.com/ouslimaneabdelilah/api-gateway-auth.git
+[submodule "services/tracking-gps-service"]
+	path = services/tracking-gps-service
+	url = https://github.com/ouslimaneabdelilah/tracking-gps-service.git
+[submodule "services/user-fleet-service"]
+	path = services/user-fleet-service
+	url = https://github.com/ouslimaneabdelilah/user-fleet-service.git
+[submodule "services/delivery-service"]
+	path = services/delivery-service
+	url = https://github.com/ouslimaneabdelilah/delivery-service.git
